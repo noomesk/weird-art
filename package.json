@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "tweakpane": "^4.0.5",
+    "wtc-gl": "^2.0.0"
+  }
+}
